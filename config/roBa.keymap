@@ -55,7 +55,7 @@
             #binding-cells = <0>;
             wait-ms = <0>;
             tap-ms = <30>;
-            bindings = <&macro_press &kp LCTRL>, <&macro_tap &msc SCRL_UP>, <&macro_release &kp LCTRL>;
+            bindings = <&macro_press &kp LCTRL>, <&macro_wait_time 30>, <&macro_press &msc SCRL_UP>, <&macro_wait_time 120>, <&macro_release &msc SCRL_UP>, <&macro_wait_time 30>, <&macro_release &kp LCTRL>;
             label = "ZOOM_IN";
         };
 
@@ -64,7 +64,7 @@
             #binding-cells = <0>;
             wait-ms = <0>;
             tap-ms = <30>;
-            bindings = <&macro_press &kp LCTRL>, <&macro_tap &msc SCRL_DOWN>, <&macro_release &kp LCTRL>;
+            bindings = <&macro_press &kp LCTRL>, <&macro_wait_time 30>, <&macro_press &msc SCRL_DOWN>, <&macro_wait_time 120>, <&macro_release &msc SCRL_DOWN>, <&macro_wait_time 30>, <&macro_release &kp LCTRL>;
             label = "ZOOM_OUT";
         };
 
