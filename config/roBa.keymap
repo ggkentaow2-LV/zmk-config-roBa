@@ -73,7 +73,7 @@
             #binding-cells = <0>;
             wait-ms = <30>;
             tap-ms = <30>;
-            bindings = <&macro_tap &kp LG(UP_ARROW)>, <&macro_wait_time 150>, <&macro_tap &kp LG(UP_ARROW)>;
+            bindings = <&macro_tap &kp LA(SPACE)>, <&macro_wait_time 250>, <&macro_tap &kp X>;
             label = "WIN_MAX";
         };
 
@@ -91,7 +91,7 @@
             #binding-cells = <0>;
             wait-ms = <30>;
             tap-ms = <30>;
-            bindings = <&macro_tap &kp LG(LS(LEFT_ARROW))>, <&macro_wait_time 200>, <&macro_tap &kp LG(UP_ARROW)>, <&macro_wait_time 150>, <&macro_tap &kp LG(UP_ARROW)>;
+            bindings = <&macro_tap &kp LG(LS(LEFT_ARROW))>;
             label = "MON_LEFT_MAX";
         };
 
@@ -100,7 +100,7 @@
             #binding-cells = <0>;
             wait-ms = <30>;
             tap-ms = <30>;
-            bindings = <&macro_tap &kp LG(LS(RIGHT_ARROW))>, <&macro_wait_time 200>, <&macro_tap &kp LG(UP_ARROW)>, <&macro_wait_time 150>, <&macro_tap &kp LG(UP_ARROW)>;
+            bindings = <&macro_tap &kp LG(LS(RIGHT_ARROW))>;
             label = "MON_RIGHT_MAX";
         };
 
