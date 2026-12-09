@@ -9,8 +9,8 @@
 };
 
 &trackball {
-    automouse-layer = <5>;
-    scroll-layers = <4>;
+    automouse-layer = <4>;
+    scroll-layers = <5>;
 };
 
 / {
@@ -32,7 +32,7 @@
                 <&macro_release>,
                 <&macro_param_1to1 &mkp MACRO_PLACEHOLDER>,
                 <&macro_tap>,
-                <&sl 5>;
+                <&sl 4>;
 
             label = "MKP_EXIT_AML";
         };
@@ -68,12 +68,30 @@
             label = "ZOOM_OUT";
         };
 
+        win_max: win_max {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <30>;
+            tap-ms = <30>;
+            bindings = <&macro_tap &kp LG(UP_ARROW)>, <&macro_wait_time 150>, <&macro_tap &kp LG(UP_ARROW)>;
+            label = "WIN_MAX";
+        };
+
+        win_min: win_min {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <30>;
+            tap-ms = <30>;
+            bindings = <&macro_tap &kp LA(SPACE)>, <&macro_wait_time 200>, <&macro_tap &kp N>;
+            label = "WIN_MIN";
+        };
+
         mon_left_max: mon_left_max {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <30>;
             tap-ms = <30>;
-            bindings = <&macro_tap &kp LG(LS(LEFT_ARROW))>, <&macro_wait_time 150>, <&macro_tap &kp LG(UP_ARROW)>;
+            bindings = <&macro_tap &kp LG(LS(LEFT_ARROW))>, <&macro_wait_time 200>, <&macro_tap &kp LG(UP_ARROW)>, <&macro_wait_time 150>, <&macro_tap &kp LG(UP_ARROW)>;
             label = "MON_LEFT_MAX";
         };
 
@@ -82,7 +100,7 @@
             #binding-cells = <0>;
             wait-ms = <30>;
             tap-ms = <30>;
-            bindings = <&macro_tap &kp LG(LS(RIGHT_ARROW))>, <&macro_wait_time 150>, <&macro_tap &kp LG(UP_ARROW)>;
+            bindings = <&macro_tap &kp LG(LS(RIGHT_ARROW))>, <&macro_wait_time 200>, <&macro_tap &kp LG(UP_ARROW)>, <&macro_wait_time 150>, <&macro_tap &kp LG(UP_ARROW)>;
             label = "MON_RIGHT_MAX";
         };
 
@@ -109,7 +127,7 @@
 
         default_layer {
             bindings = <
-&kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &lt 4 I  &kp O  &lt 6 P
+&kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &lt 5 I  &kp O  &lt 6 P
 &kp A  &kp S  &kp D  &kp F  &kp G  &lt 4 TAB  &kp EQUAL  &kp H  &kp J  &kp K  &kp L  &kp MINUS
 &mt LEFT_SHIFT Z  &kp X  &kp C  &kp V  &kp B  &lt 5 ESC  &kp AT_SIGN  &kp N  &kp M  &kp COMMA  &kp DOT  &mt LEFT_SHIFT SLASH
 &kp LCTRL  &kp LEFT_WIN  &kp LEFT_ALT  &lt 1 LA(GRAVE)  &lt 2 SPACE  &alt_tab  &kp BACKSPACE  &lt 3 ENTER  &kp DEL
@@ -145,20 +163,20 @@
             >;
         };
 
-        SCROLL {
-            bindings = <
-&trans  &trans  &trans  &trans  &trans  &kp LC(LS(TAB))  &kp LG(UP_ARROW)  &trans  &kp LC(TAB)  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LG(LEFT_ARROW)  &kp LG(DOWN_ARROW)  &kp LG(RIGHT_ARROW)  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &mon_left_max  &mon_right_max  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-            >;
-        };
-
         MOUSE {
             bindings = <
 &to_layer_0 Q  &to_layer_0 W  &to_layer_0 E  &to_layer_0 R  &to_layer_0 T  &to_layer_0 Y  &to_layer_0 U  &kp LS(LG(S))  &to_layer_0 O  &to_layer_0 P
 &to_layer_0 A  &to_layer_0 S  &to_layer_0 D  &to_layer_0 F  &to_layer_0 G  &trans  &zoom_in  &kp PAGE_UP  &mkp_exit_AML MB1  &mkp_exit_AML MB3  &mkp_exit_AML MB2  &to_layer_0 MINUS
 &trans  &to_layer_0 X  &to_layer_0 C  &to_layer_0 V  &to_layer_0 B  &trans  &zoom_out  &kp PAGE_DOWN  &to_layer_0 M  &to_layer_0 COMMA  &to_layer_0 DOT  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+
+        SCROLL {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans  &win_max  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &kp LC(LS(TAB))  &mon_left_max  &kp LG(LEFT_ARROW)  &win_min  &kp LG(RIGHT_ARROW)  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &kp LC(TAB)  &mon_right_max  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
