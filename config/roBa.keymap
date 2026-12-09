@@ -120,9 +120,9 @@
 
         ARROW {
             bindings = <
-&kp LG(LEFT_ARROW)  &kp LC(LS(TAB))         &kp UP_ARROW    &kp LC(TAB)              &kp LG(RIGHT_ARROW)                         &kp LG(LEFT_ARROW)  &kp UP_ARROW     &kp UP_ARROW            &kp LC(TAB)              &kp LG(RIGHT_ARROW)
-&kp HOME            &kp LEFT_ARROW          &kp DOWN_ARROW  &kp RIGHT_ARROW          &kp END              &kp LC(F)  &kp LC(PAGE_UP)    &kp LEFT_ARROW      &kp DOWN_ARROW   &kp RIGHT_ARROW         &kp RIGHT_ARROW          &kp END
-&kp LEFT_SHIFT      &kp LG(LC(LEFT_ARROW))  &kp F2          &kp LG(LC(RIGHT_ARROW))  &kp F4               &kp LG(V)  &kp LC(PAGE_DOWN)  &kp LC(Y)           &kp LG(LC(LEFT_ARROW))  &kp LC(LA(V))  &kp LG(LC(RIGHT_ARROW))  &kp LC(LS(M))
+&kp LG(LEFT_ARROW)  &kp LC(LS(TAB))         &kp UP_ARROW    &kp LC(TAB)              &kp LG(RIGHT_ARROW)                         &kp HOME           &kp UP_ARROW     &kp END          &kp LC(LS(TAB))  &kp LC(TAB)
+&kp HOME            &kp LEFT_ARROW          &kp DOWN_ARROW  &kp RIGHT_ARROW          &kp END              &kp LC(F)  &kp LC(PAGE_UP)    &kp LEFT_ARROW     &kp DOWN_ARROW   &kp RIGHT_ARROW  &kp LC(S)        &kp CAPSLOCK
+&kp LEFT_SHIFT      &kp LG(LC(LEFT_ARROW))  &kp F2          &kp LG(LC(RIGHT_ARROW))  &kp F4               &kp LG(V)  &kp LC(PAGE_DOWN)  &kp LC(Z)          &kp LC(Y)        &kp LC(LA(V))    &kp LC(LS(M))    &kp LG(D)
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
             >;
         };
