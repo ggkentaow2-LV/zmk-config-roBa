@@ -40,7 +40,7 @@
         parenthesis: parenthesis {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LANG_HANJA &kp LEFT_PARENTHESIS &kp RIGHT_PARENTHESIS &kp LEFT_ARROW>;
+            bindings = <&kp INT_MUHENKAN &kp LEFT_PARENTHESIS &kp RIGHT_PARENTHESIS &kp LEFT_ARROW>;
             label = "parenthesis";
         };
     };
@@ -63,7 +63,7 @@
 &kp Q             &kp W         &kp E         &kp R         &kp T                                         &kp Y  &kp U  &lt 5 I    &kp O    &lt 5 P
 &kp A             &kp S         &kp D         &kp F         &kp G        &kp ESC          &kp EQUAL       &kp H  &kp J  &kp K      &kp L    &kp MINUS
 &mt LEFT_SHIFT Z  &kp X         &kp C         &kp V         &kp B        &kp TAB          &parenthesis    &kp N  &kp M  &kp COMMA  &kp DOT  &mt LEFT_SHIFT SLASH
-&kp LCTRL         &kp LEFT_WIN  &kp LEFT_ALT  &lt 6 LANG2   &lt 2 SPACE  &lt 3 LANG1      &kp BACKSPACE   &lt 1 ENTER                           &kp DEL
+&kp LCTRL         &kp LEFT_WIN  &kp LEFT_ALT  &lt 6 INT_MUHENKAN   &lt 2 SPACE  &lt 3 INT_HENKAN      &kp BACKSPACE   &lt 1 ENTER                           &kp DEL
             >;
 
             sensor-bindings = <&scroll_up_down>;
@@ -101,7 +101,7 @@
 &to_layer_0 Q  &to_layer_0 W  &to_layer_0 E  &to_layer_0 R      &to_layer_0 T                                           &to_layer_0 Y    &to_layer_0 U     &kp LC(T)         &to_layer_0 O     &mo 5
 &to_layer_0 A  &to_layer_0 S  &to_layer_0 D  &to_layer_0 F      &to_layer_0 G      &trans             &kp LC(V)         &kp LC(LS(TAB))  &mkp_exit_AML MB1 &mkp_exit_AML MB3 &mkp_exit_AML MB2 &kp LC(TAB)
 &to_layer_0 Z  &to_layer_0 X  &to_layer_0 C  &to_layer_0 V      &to_layer_0 B      &trans             &kp LC(C)         &to_layer_0 N    &mkp MB4          &kp LC(W)         &mkp MB5          &trans
-&trans         &trans         &trans         &to_layer_0 LANG2  &trans             &to_layer_0 LANG1  &trans            &trans                                                                  &trans
+&trans         &trans         &trans         &to_layer_0 INT_MUHENKAN  &trans             &to_layer_0 INT_HENKAN  &trans            &trans                                                                  &trans
             >;
         };
 
