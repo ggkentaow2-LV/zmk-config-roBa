@@ -91,10 +91,10 @@
 
         default_layer {
             bindings = <
-&kp Q             &kp W         &kp E         &kp R         &kp T                                         &kp Y  &kp U  &lt 5 I    &kp O    &lt 6 P
-&kp A             &kp S         &kp D         &kp F         &kp G        &kp TAB          &kp EQUAL       &kp H  &kp J  &kp K      &kp L    &kp MINUS
-&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V         &kp B        &kp ESC          &kp AT_SIGN    &kp N  &kp M  &kp COMMA  &kp DOT  &mt LEFT_SHIFT SLASH
-&kp LCTRL         &kp LEFT_WIN  &kp LEFT_ALT  &lt 1 LA(GRAVE)   &lt 2 SPACE  &alt_tab      &kp BACKSPACE   &lt 3 ENTER                           &kp DEL
+&kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &lt 5 I  &kp O  &lt 6 P
+&kp A  &kp S  &kp D  &kp F  &kp G  &lt 5 TAB  &kp EQUAL  &kp H  &kp J  &kp K  &kp L  &kp MINUS
+&mt LEFT_SHIFT Z  &kp X  &kp C  &kp V  &kp B  &lt 4 ESC  &kp AT_SIGN  &kp N  &kp M  &kp COMMA  &kp DOT  &mt LEFT_SHIFT SLASH
+&kp LCTRL  &kp LEFT_WIN  &kp LEFT_ALT  &lt 1 LA(GRAVE)  &lt 2 SPACE  &alt_tab  &kp BACKSPACE  &lt 3 ENTER  &kp DEL
             >;
 
             sensor-bindings = <&scroll_up_down>;
@@ -102,37 +102,37 @@
 
         SYMBOLS {
             bindings = <
-&trans    &kp AMPERSAND    &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS                         &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &trans         &trans    &trans
-&kp TILDE &kp DOLLAR       &kp PERCENT   &kp CARET             &trans                 &trans      &trans     &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp SEMICOLON  &kp SQT   &kp BACKSLASH
-&kp GRAVE &kp EXCLAMATION  &kp AT_SIGN   &kp HASH              &trans                 &trans      &trans     &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp COLON      &kp DOUBLE_QUOTES  &kp PIPE
-&trans    &trans           &trans        &trans                &trans                 &trans      &trans     &trans                                                               &trans
+&trans  &kp AMPERSAND  &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &trans  &trans  &trans
+&trans  &kp DOLLAR  &kp PERCENT  &kp CARET  &kp TILDE  &trans  &trans  &kp LEFT_BRACE  &kp RIGHT_BRACE  &kp SEMICOLON  &kp SQT  &kp BACKSLASH
+&trans  &kp EXCLAMATION  &kp AT_SIGN  &kp HASH  &kp GRAVE  &trans  &trans  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp COLON  &kp DOUBLE_QUOTES  &kp PIPE
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
         NUM {
             bindings = <
-&kp MINUS                   &kp F10  &kp F1  &kp F2  &kp F3                                       &kp N1  &kp N2  &kp N3  &kp N0     &kp ASTERISK
-&kp SLASH                   &kp F11  &kp F4  &kp F5  &kp F6  &kp LC(LA(KP_NUMBER_0))      &trans  &kp N4  &kp N5  &kp N6  &kp PLUS   &kp SLASH
-&mt LEFT_SHIFT KP_NUMBER_0  &kp F12  &kp F7  &kp F8  &kp F9  &kp EQUAL                    &trans  &kp N7  &kp N8  &kp N9  &kp MINUS  &kp EQUAL
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
+&trans  &kp F10  &kp F1  &kp F2  &kp F3  &kp N1  &kp N2  &kp N3  &kp N0  &kp ASTERISK
+&trans  &kp F11  &kp F4  &kp F5  &kp F6  &trans  &trans  &kp N4  &kp N5  &kp N6  &kp PLUS  &kp SLASH
+&trans  &kp F12  &kp F7  &kp F8  &kp F9  &trans  &trans  &kp N7  &kp N8  &kp N9  &kp MINUS  &kp EQUAL
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
         ARROW {
             bindings = <
-&kp LG(LEFT_ARROW)  &kp LC(LS(TAB))         &kp UP_ARROW    &kp LC(TAB)              &kp LG(RIGHT_ARROW)                         &kp HOME           &kp UP_ARROW     &kp END          &kp LC(LS(TAB))  &kp LC(TAB)
-&kp HOME            &kp LEFT_ARROW          &kp DOWN_ARROW  &kp RIGHT_ARROW          &kp END              &kp LC(F)  &kp LC(PAGE_UP)    &kp LEFT_ARROW     &kp DOWN_ARROW   &kp RIGHT_ARROW  &kp LC(S)        &kp CAPSLOCK
-&kp LEFT_SHIFT      &kp LG(LC(LEFT_ARROW))  &kp F2          &kp LG(LC(RIGHT_ARROW))  &kp F4               &kp LG(V)  &kp LC(PAGE_DOWN)  &kp LC(Z)          &kp LC(Y)        &kp LC(LA(V))    &kp LC(LS(M))    &kp LG(D)
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &kp UP_ARROW  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &kp LC(C)  &kp LC(PAGE_UP)  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &kp LC(V)  &kp LC(PAGE_DOWN)  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
         MOUSE {
             bindings = <
-&to_layer_0 Q  &to_layer_0 W  &to_layer_0 E  &to_layer_0 R  &to_layer_0 T                                  &kp PAGE_UP        &zoom_in           &kp LC(T)          &to_layer_0 O      &mo 5
-&to_layer_0 A  &to_layer_0 S  &to_layer_0 D  &to_layer_0 F  &to_layer_0 G  &kp LC(C)      &kp LS(LG(S))  &kp LC(LS(TAB))    &mkp_exit_AML MB1  &mkp_exit_AML MB3  &mkp_exit_AML MB2  &kp LC(TAB)
-&to_layer_0 Z  &to_layer_0 X  &to_layer_0 C  &to_layer_0 V  &to_layer_0 B  &kp LC(V)      &kp LC(C)      &kp PAGE_DOWN      &zoom_out          &kp LC(W)          &mkp MB5           &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
+&to_layer_0 Q  &to_layer_0 W  &to_layer_0 E  &to_layer_0 R  &to_layer_0 T  &to_layer_0 Y  &to_layer_0 U  &kp LS(LG(S))  &to_layer_0 O  &to_layer_0 P
+&to_layer_0 A  &to_layer_0 S  &to_layer_0 D  &to_layer_0 F  &to_layer_0 G  &trans  &zoom_in  &kp PAGE_UP  &mkp_exit_AML MB1  &mkp_exit_AML MB3  &mkp_exit_AML MB2  &to_layer_0 MINUS
+&trans  &to_layer_0 X  &to_layer_0 C  &to_layer_0 V  &to_layer_0 B  &trans  &zoom_out  &kp PAGE_DOWN  &to_layer_0 M  &to_layer_0 COMMA  &to_layer_0 DOT  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
