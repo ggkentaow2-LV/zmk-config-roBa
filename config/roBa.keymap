@@ -156,7 +156,7 @@
 
         ARROW {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &kp UP_ARROW  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &kp LS(LG(S))  &kp UP_ARROW  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &kp LC(C)  &kp LC(PAGE_UP)  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &kp CAPSLOCK
 &trans  &trans  &trans  &trans  &trans  &kp LC(V)  &kp LC(PAGE_DOWN)  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
