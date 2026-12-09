@@ -68,6 +68,24 @@
             label = "ZOOM_OUT";
         };
 
+        mon_left_max: mon_left_max {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <30>;
+            tap-ms = <30>;
+            bindings = <&macro_tap &kp LG(LS(LEFT_ARROW))>, <&macro_wait_time 150>, <&macro_tap &kp LG(UP_ARROW)>;
+            label = "MON_LEFT_MAX";
+        };
+
+        mon_right_max: mon_right_max {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <30>;
+            tap-ms = <30>;
+            bindings = <&macro_tap &kp LG(LS(RIGHT_ARROW))>, <&macro_wait_time 150>, <&macro_tap &kp LG(UP_ARROW)>;
+            label = "MON_RIGHT_MAX";
+        };
+
         parenthesis: parenthesis {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
@@ -113,7 +131,7 @@
             bindings = <
 &trans  &kp F10  &kp F1  &kp F2  &kp F3  &kp N1  &kp N2  &kp N3  &kp N0  &kp ASTERISK
 &trans  &kp F11  &kp F4  &kp F5  &kp F6  &trans  &trans  &kp N4  &kp N5  &kp N6  &kp PLUS  &kp SLASH
-&trans  &kp F12  &kp F7  &kp F8  &kp F9  &trans  &trans  &kp N7  &kp N8  &kp N9  &kp MINUS  &kp EQUAL
+&trans  &kp F12  &kp F7  &kp F8  &kp F9  &trans  &kp DOT  &kp N7  &kp N8  &kp N9  &kp MINUS  &kp EQUAL
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
@@ -121,7 +139,7 @@
         ARROW {
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans  &kp UP_ARROW  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &kp LC(C)  &kp LC(PAGE_UP)  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &kp LC(C)  &kp LC(PAGE_UP)  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &kp CAPSLOCK
 &trans  &trans  &trans  &trans  &trans  &kp LC(V)  &kp LC(PAGE_DOWN)  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
@@ -138,10 +156,10 @@
 
         SCROLL {
             bindings = <
-&trans  &trans  &trans  &trans  &trans                      &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
+&trans  &trans  &trans  &trans  &trans  &kp LC(LS(TAB))  &kp LG(UP_ARROW)  &trans  &kp LC(TAB)  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LG(LEFT_ARROW)  &kp LG(DOWN_ARROW)  &kp LG(RIGHT_ARROW)  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &mon_left_max  &mon_right_max  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
