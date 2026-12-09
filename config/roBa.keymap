@@ -50,6 +50,24 @@
             label = "ALT_TAB";
         };
 
+        zoom_in: zoom_in {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            tap-ms = <30>;
+            bindings = <&macro_press &kp LCTRL>, <&macro_tap &msc SCRL_UP>, <&macro_release &kp LCTRL>;
+            label = "ZOOM_IN";
+        };
+
+        zoom_out: zoom_out {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            tap-ms = <30>;
+            bindings = <&macro_press &kp LCTRL>, <&macro_tap &msc SCRL_DOWN>, <&macro_release &kp LCTRL>;
+            label = "ZOOM_OUT";
+        };
+
         parenthesis: parenthesis {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
@@ -75,8 +93,8 @@
             bindings = <
 &kp Q             &kp W         &kp E         &kp R         &kp T                                         &kp Y  &kp U  &lt 5 I    &kp O    &lt 6 P
 &kp A             &kp S         &kp D         &kp F         &kp G        &kp TAB          &kp EQUAL       &kp H  &kp J  &kp K      &kp L    &kp MINUS
-&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V         &kp B        &kp ESC          &kp LS(LG(S))    &kp N  &kp M  &kp COMMA  &kp DOT  &mt LEFT_SHIFT SLASH
-&kp LCTRL         &kp LEFT_WIN  &kp LEFT_ALT  &lt 2 LA(GRAVE)   &lt 3 SPACE  &alt_tab      &kp BACKSPACE   &lt 1 ENTER                           &kp DEL
+&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V         &kp B        &kp ESC          &kp AT_SIGN    &kp N  &kp M  &kp COMMA  &kp DOT  &mt LEFT_SHIFT SLASH
+&kp LCTRL         &kp LEFT_WIN  &kp LEFT_ALT  &lt 1 LA(GRAVE)   &lt 2 SPACE  &alt_tab      &kp BACKSPACE   &lt 3 ENTER                           &kp DEL
             >;
 
             sensor-bindings = <&scroll_up_down>;
@@ -93,28 +111,28 @@
 
         NUM {
             bindings = <
-&kp MINUS                   &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp PLUS                                                 &kp LC(PAGE_UP)   &kp F7  &kp F8  &kp F9  &kp F10
-&kp SLASH                   &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp ASTERISK  &kp LC(LA(KP_NUMBER_0))      &trans      &kp LC(PAGE_DOWN)   &kp F4  &kp F5  &kp F6  &kp F11
-&mt LEFT_SHIFT KP_NUMBER_0  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp PERIOD    &kp EQUAL                    &trans      &kp ESC  &kp F1  &kp F2  &kp F3  &kp F12
-&trans                      &trans           &trans           &trans           &trans        &trans                       &trans      &trans                           &trans
+&kp MINUS                   &kp F10  &kp F1  &kp F2  &kp F3                                       &kp N1  &kp N2  &kp N3  &kp N0     &kp ASTERISK
+&kp SLASH                   &kp F11  &kp F4  &kp F5  &kp F6  &kp LC(LA(KP_NUMBER_0))      &trans  &kp N4  &kp N5  &kp N6  &kp PLUS   &kp SLASH
+&mt LEFT_SHIFT KP_NUMBER_0  &kp F12  &kp F7  &kp F8  &kp F9  &kp EQUAL                    &trans  &kp N7  &kp N8  &kp N9  &kp MINUS  &kp EQUAL
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
             >;
         };
 
         ARROW {
             bindings = <
-&kp LG(LEFT_ARROW)  &kp LC(LS(TAB))           &kp UP_ARROW    &kp LC(TAB)               &kp LG(RIGHT_ARROW)                     &kp LG(LEFT_ARROW)  &kp LC(LS(TAB))           &kp UP_ARROW    &kp LC(TAB)               &kp LG(RIGHT_ARROW)
-&kp HOME            &kp LEFT_ARROW            &kp DOWN_ARROW  &kp RIGHT_ARROW           &kp END              &kp LC(F)      &kp LC(S)     &kp HOME            &kp LEFT_ARROW            &kp DOWN_ARROW  &kp RIGHT_ARROW           &kp END
-&kp LEFT_SHIFT      &kp LG(LC(LEFT_ARROW))    &kp F2          &kp LG(LC(RIGHT_ARROW))   &kp F4               &kp LG(V)      &kp LC(Z)     &kp LC(Y)              &kp LG(LC(LEFT_ARROW))    &kp LC(LA(V))          &kp LG(LC(RIGHT_ARROW))   &kp LC(LS(M))
-&trans              &trans                    &trans          &trans                    &trans               &trans      &trans     &trans                                                                                &trans
+&kp LG(LEFT_ARROW)  &kp LC(LS(TAB))         &kp UP_ARROW    &kp LC(TAB)              &kp LG(RIGHT_ARROW)                         &kp LG(LEFT_ARROW)  &kp UP_ARROW     &kp UP_ARROW            &kp LC(TAB)              &kp LG(RIGHT_ARROW)
+&kp HOME            &kp LEFT_ARROW          &kp DOWN_ARROW  &kp RIGHT_ARROW          &kp END              &kp LC(F)  &kp LC(PAGE_UP)    &kp LEFT_ARROW      &kp DOWN_ARROW   &kp RIGHT_ARROW         &kp RIGHT_ARROW          &kp END
+&kp LEFT_SHIFT      &kp LG(LC(LEFT_ARROW))  &kp F2          &kp LG(LC(RIGHT_ARROW))  &kp F4               &kp LG(V)  &kp LC(PAGE_DOWN)  &kp LC(Y)           &kp LG(LC(LEFT_ARROW))  &kp LC(LA(V))  &kp LG(LC(RIGHT_ARROW))  &kp LC(LS(M))
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
             >;
         };
 
         MOUSE {
             bindings = <
-&to_layer_0 Q  &to_layer_0 W  &to_layer_0 E  &to_layer_0 R      &to_layer_0 T                                           &to_layer_0 Y    &to_layer_0 U     &kp LC(T)         &to_layer_0 O     &mo 5
-&to_layer_0 A  &to_layer_0 S  &to_layer_0 D  &to_layer_0 F      &to_layer_0 G      &trans             &kp LC(V)         &kp LC(LS(TAB))  &mkp_exit_AML MB1 &mkp_exit_AML MB3 &mkp_exit_AML MB2 &kp LC(TAB)
-&to_layer_0 Z  &to_layer_0 X  &to_layer_0 C  &to_layer_0 V      &to_layer_0 B      &trans             &kp LC(C)         &to_layer_0 N    &mkp MB4          &kp LC(W)         &mkp MB5          &trans
-&trans         &trans         &trans         &trans  &trans             &trans  &trans            &trans                                                                  &trans
+&to_layer_0 Q  &to_layer_0 W  &to_layer_0 E  &to_layer_0 R  &to_layer_0 T                                  &kp PAGE_UP        &zoom_in           &kp LC(T)          &to_layer_0 O      &mo 5
+&to_layer_0 A  &to_layer_0 S  &to_layer_0 D  &to_layer_0 F  &to_layer_0 G  &kp LC(C)      &kp LS(LG(S))  &mkp_exit_AML MB1  &mkp_exit_AML MB3  &mkp_exit_AML MB2  &mkp_exit_AML MB2  &kp LC(TAB)
+&to_layer_0 Z  &to_layer_0 X  &to_layer_0 C  &to_layer_0 V  &to_layer_0 B  &kp LC(V)      &kp LC(C)      &kp PAGE_DOWN      &zoom_out          &kp LC(W)          &mkp MB5           &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
             >;
         };
 
