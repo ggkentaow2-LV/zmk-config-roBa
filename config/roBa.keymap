@@ -174,9 +174,9 @@
 
         SCROLL {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &win_max  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &kp LC(LS(TAB))  &mon_left_max  &kp LG(LEFT_ARROW)  &win_min  &kp LG(RIGHT_ARROW)  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &kp LC(TAB)  &mon_right_max  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &kp LC(LS(TAB))  &trans  &win_max  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &kp LC(TAB)  &trans  &mon_left_max  &kp LG(LEFT_ARROW)  &win_min  &kp LG(RIGHT_ARROW)  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &mon_right_max  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
