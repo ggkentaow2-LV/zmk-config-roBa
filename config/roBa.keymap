@@ -138,8 +138,8 @@
             bindings = <
 &kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &lt 5 I  &kp O  &lt 6 P
 &kp A  &kp S  &kp D  &kp F  &kp G  &lt 4 TAB  &kp EQUAL  &kp H  &kp J  &kp K  &kp L  &kp MINUS
-&mt LEFT_SHIFT Z  &kp X  &kp C  &kp V  &kp B  &lt 5 ESC  &kp AT_SIGN  &kp N  &kp M  &kp COMMA  &kp DOT  &mt LEFT_SHIFT SLASH
-&kp LCTRL  &kp LEFT_WIN  &lt 1 LA(GRAVE)  &kp LEFT_ALT  &lt 2 SPACE  &alt_tab  &kp BACKSPACE  &lt 3 ENTER  &kp DEL
+&mt LEFT_SHIFT Z  &kp X  &kp C  &kp V  &kp B  &lt 5 ESC  &lt 1 AT_SIGN  &kp N  &kp M  &kp COMMA  &kp DOT  &mt LEFT_SHIFT SLASH
+&kp LCTRL  &kp LEFT_WIN  &kp LEFT_ALT  &mt LEFT_ALT LA(GRAVE)  &lt 2 SPACE  &alt_tab  &kp BACKSPACE  &lt 3 ENTER  &kp DEL
             >;
 
             sensor-bindings = <&scroll_up_down>;
@@ -165,16 +165,16 @@
 
         ARROW {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &kp LS(LG(S))  &kp UP_ARROW  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &kp LC(C)  &kp LC(PAGE_UP)  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &kp CAPSLOCK
-&trans  &trans  &trans  &trans  &trans  &kp LC(V)  &kp LC(PAGE_DOWN)  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &none  &kp UP_ARROW  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &kp LC(Y)  &kp LC(C)  &kp LC(PAGE_UP)  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &kp CAPSLOCK
+&trans  &trans  &trans  &trans  &kp LC(Z)  &kp LC(V)  &kp LC(PAGE_DOWN)  &trans  &kp LS(LG(S))  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
         MOUSE {
             bindings = <
-&to_layer_0 Q  &to_layer_0 W  &to_layer_0 E  &to_layer_0 R  &to_layer_0 T  &to_layer_0 Y  &to_layer_0 U  &kp LS(LG(S))  &to_layer_0 O  &to_layer_0 P
+&to_layer_0 Q  &to_layer_0 W  &to_layer_0 E  &to_layer_0 R  &to_layer_0 T  &to_layer_0 Y  &to_layer_0 U  &none  &to_layer_0 O  &to_layer_0 P
 &to_layer_0 A  &to_layer_0 S  &to_layer_0 D  &to_layer_0 F  &to_layer_0 G  &trans  &zoom_in  &kp PAGE_UP  &mkp_exit_AML MB1  &mkp_exit_AML MB3  &mkp_exit_AML MB2  &to_layer_0 MINUS
 &trans  &to_layer_0 X  &to_layer_0 C  &to_layer_0 V  &to_layer_0 B  &trans  &zoom_out  &kp PAGE_DOWN  &to_layer_0 M  &to_layer_0 COMMA  &to_layer_0 DOT  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
