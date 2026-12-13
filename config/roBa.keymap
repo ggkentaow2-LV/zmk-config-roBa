@@ -213,7 +213,7 @@
 &trans  &trans  &trans  &trans  &trans  &kp LC(N)  &kp LC(TAB)  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LC(W)  &kp LC(LS(TAB))  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &mkp MB4  &mkp MB5  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &kp LA(LEFT)  &kp LA(RIGHT)  &trans
             >;
         };
     };
