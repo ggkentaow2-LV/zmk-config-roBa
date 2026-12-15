@@ -148,7 +148,7 @@
 &kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &lt 7 I  &kp O  &lt 6 P
 &kp A  &kp S  &kp D  &kp F  &kp G  &lt 4 TAB  &kp EQUAL  &kp H  &kp J  &kp K  &kp L  &kp MINUS
 &mt LEFT_SHIFT Z  &kp X  &kp C  &kp V  &kp B  &lt 5 ESC  &lt 1 AT_SIGN  &kp N  &kp M  &kp COMMA  &kp DOT  &mt LEFT_SHIFT SLASH
-&kp LCTRL  &kp LEFT_WIN  &kp LA(GRAVE)  &kp LEFT_ALT  &lt 2 SPACE  &alt_tab  &kp BACKSPACE  &lt_enter 3 ENTER  &kp DEL
+&kp LCTRL  &kp LEFT_WIN  &kp LA(GRAVE)  &lt 1 LEFT_ALT  &lt 2 SPACE  &alt_tab  &kp BACKSPACE  &lt_enter 3 ENTER  &kp DEL
             >;
 
             sensor-bindings = <&scroll_up_down>;
